@@ -1,0 +1,24 @@
+{
+  "repository": "HereLiesAz/QuicLoc",
+  "repository_id": "1177478037",
+  "workflow_path": ".github/workflows/android-play-release.yml",
+  "execution_repository": "HereLiesAz/workflows",
+  "run_id": "51116555490",
+  "attempt": "1",
+  "created_at": "2026-12-22T16:58:46Z",
+  "conclusion": "success",
+  "target_sha": "d9f93c0bc6772615ddfc98091fb1a225c07234b1",
+  "target_ref": "main",
+  "event": "workflow_dispatch",
+  "archive": {
+    "status": "complete",
+    "bytes": 235382,
+    "parts": [
+      {
+        "name": "logs.zip",
+        "bytes": 235382,
+        "sha": "d457970d1586e5356c799c6a4108f7c631428992"
+      }
+    ]
+  }
+}
